@@ -1,0 +1,6 @@
+{
+  "className": "ScreenGui",
+  "bool": { "ResetOnSpawn": "false" },
+  "token": { "ScreenInsets": "2", "ZIndexBehavior": "1" },
+  "int": { "DisplayOrder": "5" }
+}

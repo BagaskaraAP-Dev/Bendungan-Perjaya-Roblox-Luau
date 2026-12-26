@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.luau linguist-language=Luau
+*.rbxlx binary
+*.jpg binary
+*.png binary
+*.mp3 binary
+*.docx binary

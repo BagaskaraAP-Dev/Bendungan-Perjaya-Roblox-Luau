@@ -1,0 +1,1 @@
+{"name":"bendungan-perjaya-3d","private":true,"type":"module","description":"Tampilan 3D Bendung Perjaya untuk mooncrust.my.id/bendungan-perjaya","dependencies":{"esbuild":"^0.28.2","three":"^0.188.0"}}
