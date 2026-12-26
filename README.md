@@ -95,6 +95,12 @@ sh bangun.sh hasil
 - Sudah: dibangun dan diuji Play di Roblox Studio tanpa error. Kendaraan, memancing, pesan makanan, dan 19 titik Jelajah berjalan. Tampilan HP dicek lewat simulator Studio.
 - Belum: dicoba di HP sungguhan dan dimainkan banyak orang sekaligus.
 
+## Tulisan tentang map ini
+
+- Sejarah Bendung Perjaya: [Blogspot](https://bagaskaraamuktipalapa.blogspot.com/2026/12/sejarah-bendung-perjaya-map-roblox.html), [Medium](https://medium.com/@karabagas580/bendung-perjaya-cerita-di-balik-irigasi-komering-dan-map-roblox-nya-4bca56c66636), [Telegraph](https://telegra.ph/Bendung-Perjaya-OKU-Timur-sejarah-cara-kerja-dan-map-Roblox-nya-12-26)
+- Cara membuat map: [WordPress](https://bagaskaraamuktipalapa.wordpress.com/2026/12/26/cara-membuat-map-roblox-bendungan-perjaya/), [Substack](https://bagaskaraamuktipalapa.substack.com/p/membangun-bendung-perjaya-di-roblox), [Rentry](https://rentry.co/bagaskara-bendungan-perjaya)
+- Tangkapan layar semua halaman ada di `terbit/Daftar-Publikasi-Bendungan-Perjaya.docx`.
+
 ## Sumber
 
 1. Disnakertrans Sumatera Selatan, [Database Ketransmigrasian 2023](https://static2.sumselgo.id/disnaker/document/2025/8ec478e209d80a2c7108bdf5841b3479603875.pdf)
