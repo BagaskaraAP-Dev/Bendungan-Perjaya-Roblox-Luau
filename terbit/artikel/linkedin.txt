@@ -1,0 +1,13 @@
+Bendung Perjaya mengairi sawah di Sumatera Selatan dan Lampung. Letaknya di Sungai Komering, di kabupaten saya, OKU Timur. Minggu ini saya membangunnya lagi di Roblox.
+
+Letak sungai, jalan, saluran, dan bak pengendapnya mengikuti OpenStreetMap. Bangunannya dirakit 40 skrip Luau menjadi 5.938 part. File map yang sama lalu saya ubah jadi tampilan 3D di browser, supaya yang tidak punya Roblox tetap bisa melihatnya.
+
+Sambil mengerjakan ini saya membaca laporan evaluasi JICA. Proyeknya mulai Oktober 1991, pernah tertinggal 2,5 tahun, dan bendungnya selesai Februari 1996. Produksi padi di daerah tahap pertamanya naik dari 179.885 ton pada 1990 menjadi 284.963 ton pada 1999.
+
+Cerita 3D: https://mooncrust.my.id/bendungan-perjaya
+Main di Roblox: https://www.roblox.com/games/123932692328115
+Kode lengkap: https://github.com/BagaskaraAP-Dev/Bendungan-Perjaya-Roblox-Luau
+
+Bagaskara Amukti Palapa
+
+#Roblox #Luau #OKUTimur
